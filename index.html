@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ക്യാൻ കോട്ടയം (CAN KOTTAYAM) 2026-27 | അർപ്പൂക്കര ഗ്രാമപഞ്ചായത്ത് &amp; FHC അതിരമ്പുഴ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --primary-light: #ccfbf1;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --high: #b91c1c;
+      --high-bg: #fee2e2;
+      --med: #b45309;
+      --med-bg: #fef3c7;
+      --low: #15803d;
+      --low-bg: #dcfce7;
+      --wa: #16a34a;
+      --wa-dark: #15803d;
+      --radius: 14px;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans Malayalam', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    .container { max-width: 960px; margin: 0 auto; padding: 16px; }
+
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand h1 { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.01em; }
+    .brand p { font-size: 0.92rem; opacity: 0.95; margin-top: 4px; }
+    .nav-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab-btn {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .tab-btn.active, .tab-btn:hover { background: #fff; color: var(--primary-dark); }
+
+    .header-contact {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+      font-size: 0.88rem;
+    }
+    .contact-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .contact-pill.wa { background: var(--wa); color: #fff; }
+    .contact-pill.wa:hover { background: var(--wa-dark); }
+
+    /* Cards */
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+      border: 1px solid #e2e8f0;
+    }
+    .card-title { font-size: 1.15rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 14px; }
+
+    /* Progress Bar */
+    .steps-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .step-item {
+      background: #e2e8f0;
+      color: var(--muted);
+      border-radius: 10px;
+      padding: 8px 6px;
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .step-item.active { background: var(--primary); color: #fff; }
+    .step-item.done { background: var(--primary-light); color: var(--primary-dark); }
+
+    /* Form Controls */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-group { margin-bottom: 14px; }
+    label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 5px; color: #1e293b; }
+    .req { color: #dc2626; }
+    input[type="text"], input[type="number"], input[type="tel"], input[type="password"], input[type="url"], select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #fff;
+      color: var(--text);
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+    }
+
+    .hwc-badge {
+      display: none;
+      margin-top: 8px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      border: 1px solid #5eead4;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .check-group {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      background: #f8fafc;
+      cursor: pointer;
+      font-weight: 500;
+      font-size: 0.92rem;
+    }
+    .check-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .section-box {
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+      background: #fcfdfd;
+    }
+    .section-box h3 { font-size: 0.98rem; color: var(--primary-dark); margin-bottom: 8px; }
+
+    /* Buttons */
+    .btn-row { display: flex; justify-content: space-between; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+    .btn {
+      padding: 11px 20px;
+      border-radius: 10px;
+      border: none;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-secondary { background: #e2e8f0; color: #1e293b; }
+    .btn-secondary:hover { background: #cbd5e1; }
+    .btn-wa { background: var(--wa); color: #fff; }
+    .btn-wa:hover { background: var(--wa-dark); }
+    .btn-danger { background: #fee2e2; color: #b91c1c; border: 1px solid #fecaca; }
+    .btn-sm { padding: 6px 10px; font-size: 0.82rem; border-radius: 8px; }
+
+    /* Priority Badges */
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .badge-high { background: var(--high-bg); color: var(--high); border: 1px solid #fca5a5; }
+    .badge-med { background: var(--med-bg); color: var(--med); border: 1px solid #fcd34d; }
+    .badge-low { background: var(--low-bg); color: var(--low); border: 1px solid #86efac; }
+    .badge-sync { background: #e0f2fe; color: #0369a1; border: 1px solid #7dd3fc; }
+    .badge-local { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+
+    /* Confirmation Slip */
+    .slip-box {
+      border: 2px solid var(--primary);
+      border-radius: 12px;
+      padding: 18px;
+      background: #fff;
+    }
+    .slip-header {
+      text-align: center;
+      border-bottom: 1.5px dashed #94a3b8;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+    .slip-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 18px;
+      font-size: 0.92rem;
+    }
+    .slip-grid .full { grid-column: 1 / -1; }
+    .slip-label { color: var(--muted); font-size: 0.82rem; font-weight: 600; }
+    .slip-val { font-weight: 700; color: var(--text); }
+    .hwc-highlight {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      border: 1px solid var(--primary);
+      font-weight: 700;
+      text-align: center;
+    }
+
+    /* Dashboard */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .stat-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+    }
+    .stat-num { font-size: 1.6rem; font-weight: 800; color: var(--primary-dark); }
+    .stat-label { font-size: 0.82rem; color: var(--muted); font-weight: 600; }
+    .filters-bar {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td {
+      padding: 10px 8px;
+      border-bottom: 1px solid #e2e8f0;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f1f5f9; font-weight: 700; color: #334155; white-space: nowrap; }
+
+    /* Sync Settings Box */
+    .sync-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .sync-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+    .sync-row input { flex: 1; min-width: 220px; }
+
+    /* Login Card */
+    .login-box { max-width: 420px; margin: 20px auto; }
+    .pw-wrap { position: relative; }
+    .pw-toggle {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+      font-family: inherit;
+    }
+
+    .review-list { list-style: none; }
+    .review-list li {
+      padding: 6px 0;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 0.92rem;
+    }
+    .review-list strong { color: #334155; }
+
+    .hidden { display: none !important; }
+    .footer {
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--muted);
+      padding: 14px 0 24px;
+    }
+
+    /* Responsive */
+    @media (max-width: 720px) {
+      .grid-2, .stats-grid, .filters-bar, .slip-grid { grid-template-columns: 1fr; }
+      .steps-bar { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* A4 Black-and-White Print Stylesheet */
+    @media print {
+      @page { size: A4; margin: 12mm; }
+      body { background: #fff !important; color: #000 !important; font-size: 11pt; }
+      .header, .nav-tabs, .steps-bar, .no-print, .footer, #loginView, #dashboardView { display: none !important; }
+      .container { max-width: 100%; padding: 0; }
+      .card { box-shadow: none !important; border: none !important; padding: 0 !important; }
+      .slip-box { border: 1.5px solid #000 !important; color: #000 !important; }
+      .hwc-highlight, .badge {
+        background: #fff !important;
+        color: #000 !important;
+        border: 1px solid #000 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header no-print">
+      <div class="header-top">
+        <div class="brand">
+          <h1>ക്യാൻ കോട്ടയം (CAN KOTTAYAM) 2026-27</h1>
+          <p>അർപ്പൂക്കര ഗ്രാമപഞ്ചായത്ത് &amp; കുടുംബാരോഗ്യ കേന്ദ്രം അതിരമ്പുഴ — പ്രാഥമിക ക്യാൻസർ നിർണ്ണയ രജിസ്ട്രേഷൻ പോർട്ടൽ</p>
+        </div>
+        <div class="nav-tabs">
+          <button class="tab-btn active" id="tabReg" onclick="switchView('reg')">രജിസ്ട്രേഷൻ</button>
+          <button class="tab-btn" id="tabDash" onclick="switchView('dash')">ഡാഷ്‌ബോർഡ്</button>
+        </div>
+      </div>
+      <div class="header-contact">
+        <span>സഹായത്തിനും വിവരങ്ങൾക്കും:</span>
+        <a class="contact-pill" href="tel:9747004875">📞 9747004875</a>
+        <a class="contact-pill wa" id="headerWaLink" target="_blank" rel="noopener">💬 WhatsApp</a>
+      </div>
+    </header>
+
+    <!-- REGISTRATION VIEW -->
+    <main id="regView">
+      <div class="steps-bar no-print" id="stepsBar">
+        <div class="step-item active" id="st1">1. വ്യക്തിവിവരങ്ങൾ</div>
+        <div class="step-item" id="st2">2. മുൻകാല ചരിത്രം</div>
+        <div class="step-item" id="st3">3. ലക്ഷണങ്ങൾ</div>
+        <div class="step-item" id="st4">4. സമർപ്പണം</div>
+      </div>
+
+      <form id="regForm" onsubmit="return false;">
+        <!-- STEP 1 -->
+        <section class="card" id="step1">
+          <h2 class="card-title">ഘട്ടം 1: വ്യക്തിവിവരങ്ങൾ</h2>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="name">പേര് <span class="req">*</span></label>
+              <input type="text" id="name" placeholder="പൂർണ്ണമായ പേര് നൽകുക" required />
+            </div>
+            <div class="form-group">
+              <label for="age">വയസ്സ് <span class="req">*</span></label>
+              <input type="number" id="age" min="1" max="120" placeholder="ഉദാ: 45" required />
+            </div>
+            <div class="form-group">
+              <label for="gender">ലിംഗഭേദം <span class="req">*</span></label>
+              <select id="gender" required onchange="toggleFemaleSections()">
+                <option value="">തിരഞ്ഞെടുക്കുക</option>
+                <option value="പുരുഷൻ">പുരുഷൻ</option>
+                <option value="സ്ത്രീ">സ്ത്രീ</option>
+                <option value="മറ്റുള്ളവ">മറ്റുള്ളവ</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="phone">മൊബൈൽ നമ്പർ <span class="req">*</span></label>
+              <input type="tel" id="phone" maxlength="10" pattern="[0-9]{10}" placeholder="10 അക്ക മൊബൈൽ നമ്പർ" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="ward">വാർഡ് (1 മുതൽ 17 വരെ) <span class="req">*</span></label>
+            <select id="ward" required onchange="updateHwcDisplay()">
+              <option value="">വാർഡ് തിരഞ്ഞെടുക്കുക</option>
+            </select>
+            <div id="hwcBadge" class="hwc-badge"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="address">വീട്ടുപേര് / മേൽവിലാസം <span class="req">*</span></label>
+            <textarea id="address" rows="2" placeholder="വീട്ടുപേര്, സ്ഥലം" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="asha">ആശാ വർക്കറുടെ പേര് (നിർബന്ധമില്ല)</label>
+            <input type="text" id="asha" placeholder="ആശാ വർക്കറുടെ പേര്" />
+          </div>
+
+          <div class="btn-row" style="justify-content: flex-end;">
+            <button type="button" class="btn btn-primary" onclick="goStep(2)">അടുത്തത് →</button>
+          </div>
+        </section>
+
+        <!-- STEP 2 -->
+        <section class="card hidden" id="step2">
+          <h2 class="card-title">ഘട്ടം 2: ജീവിതശൈലിയും മുൻകാല ചരിത്രവും</h2>
+          <p style="font-size:0.88rem; color:var(--muted); margin-bottom:12px;">താഴെ പറയുന്നവയിൽ ബാധകമായവ ടിക്ക് ചെയ്യുക:</p>
+          <div class="check-group">
+            <label class="check-item"><input type="checkbox" name="risk" value="പുകയില ചവയ്ക്കൽ / മുറുക്ക് (Tobacco chewing)" /> പുകയില ചവയ്ക്കൽ / മുറുക്ക് / ഹാൻസ് ഉപയോഗം</label>
+            <label class="check-item"><input type="checkbox" name="risk" value="പുകവലി ശീലം (Smoking)" /> പുകവലി ശീലം</label>
+            <label class="check-item"><input type="checkbox" name="risk" value="മദ്യപാന ശീലം (Alcohol use)" /> മദ്യപാന ശീലം</label>
+            <label class="check-item"><input type="checkbox" name="risk" value="കുടുംബത്തിൽ ക്യാൻസർ ചരിത്രം (Family history)" /> കുടുംബത്തിൽ ആർക്കെങ്കിലും ക്യാൻസർ ചരിത്രമുണ്ട്</label>
+            <label class="check-item"><input type="checkbox" name="risk" value="മുമ്പ് ബയോപ്സി / ക്യാൻസർ പരിശോധന (Previous biopsy/screening)" /> മുമ്പ് ബയോപ്സി അല്ലെങ്കിൽ ക്യാൻസർ പരിശോധന നടത്തിയിട്ടുണ്ട്</label>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary" onclick="goStep(1)">← പിന്നോട്ട്</button>
+            <button type="button" class="btn btn-primary" onclick="goStep(3)">അടുത്തത് →</button>
+          </div>
+        </section>
+
+        <!-- STEP 3 -->
+        <section class="card hidden" id="step3">
+          <h2 class="card-title">ഘട്ടം 3: ലക്ഷണങ്ങളുടെ പരിശോധന</h2>
+          <p style="font-size:0.88rem; color:var(--muted); margin-bottom:12px;">നിലവിൽ എന്തെങ്കിലും ലക്ഷണങ്ങൾ ഉണ്ടെങ്കിൽ മാത്രം ടിക്ക് ചെയ്യുക. ഇല്ലെങ്കിൽ നേരെ അടുത്ത ഘട്ടത്തിലേക്ക് പോകാം.</p>
+
+          <div class="section-box">
+            <h3>വായിലെ / തൊണ്ടയിലെ ലക്ഷണങ്ങൾ (Oral / Throat)</h3>
+            <div class="check-group">
+              <label class="check-item"><input type="checkbox" name="sym" value="വായിൽ ഉണങ്ങാത്ത വ്രണം" /> വായിൽ രണ്ടാഴ്ചയിലധികം ഉണങ്ങാത്ത വ്രണം</label>
+              <label class="check-item"><input type="checkbox" name="sym" value="വായിൽ വെളുത്തതോ ചുവന്നതോ ആയ പാടുകൾ" /> വായിൽ വെളുത്തതോ ചുവന്നതോ ആയ പാടുകൾ</label>
+              <label class="check-item"><input type="checkbox" name="sym" value="ഭക്ഷണം ഇറക്കാൻ ബുദ്ധിമുട്ട്" /> ഭക്ഷണം ഇറക്കാൻ ബുദ്ധിമുട്ട്</label>
+              <label class="check-item"><input type="checkbox" name="sym" value="ശബ്ദത്തിലെ മാറ്റം" /> വിട്ടുമാറാത്ത ശബ്ദത്തിലെ മാറ്റം (ഒച്ചയടപ്പ്)</label>
+            </div>
+          </div>
+
+          <div class="section-box hidden" id="breastSection">
+            <h3>സ്തനാർബുദ ലക്ഷണങ്ങൾ (Breast)</h3>
+            <div class="check-group">
+              <label class="check-item"><input type="checkbox" name="sym" value="സ്തനത്തിലോ കക്ഷത്തിലോ മുഴ" /> സ്തനത്തിലോ കക്ഷത്തിലോ മുഴ</label>
+              <label class="check-item"><input type="checkbox" name="sym" value="സ്തനത്തിലെ ചർമ്മത്തിലെ മാറ്റങ്ങൾ" /> ചർമ്മത്തിലെ മാറ്റങ്ങൾ / ചുളിവ് / കുഴിയ്ക്കൽ</label>
+              <label class="check-item"><input type="checkbox" name="sym" value="മുലക്കണ്ണിൽ നിന്നുള്ള സ്രവം" /> മുലക്കണ്ണിൽ നിന്നുള്ള അസാധാരണ സ്രവം / രക്തം</label>
+            </div>
+          </div>
+
+          <div class="section-box hidden" id="cervicalSection">
+            <h3>ഗർഭാശയഗള / മറ്റു സ്ത്രീരോഗ ലക്ഷണങ്ങൾ (Cervical)</h3>
+            <div class="check-group">
+              <label class="check-item"><input type="checkbox" name="sym" value="അസാധാരണമായ രക്തസ്രാവം" /> ആർത്തവത്തിനിടയിലോ ആർത്തവവിരാമത്തിന് ശേഷമോ അസാധാരണമായ രക്തസ്രാവം</label>
+              <label class="check-item"><input type="checkbox" name="sym" value="ദുർഗന്ധമുള്ള വെള്ളപോക്ക്" /> ദുർഗന്ധമുള്ള വെള്ളപോക്ക്</label>
+              <label class="check-item"><input type="checkbox" name="sym" value="അടിവയറ്റിലെ വേദന" /> വിട്ടുമാറാത്ത അടിവയറ്റിലെ വേദന</label>
+            </div>
+          </div>
+
+          <div class="section-box">
+            <h3>പൊതുവായ ലക്ഷണങ്ങൾ (General)</h3>
+            <div class="check-group">
+              <label class="check-item"><input type="checkbox" name="sym" value="അകാരണമായ ഭാരക്കുറവ്" /> അകാരണമായ ഭാരക്കുറവ്</label>
+              <label class="check-item"><input type="checkbox" name="sym" value="വിട്ടുമാറാത്ത ചുമ" /> രണ്ടാഴ്ചയിലധികം വിട്ടുമാറാത്ത ചുമ</label>
+              <label class="check-item"><input type="checkbox" name="sym" value="മല/മൂത്ര വിസർജ്ജനത്തിലെ മാറ്റങ്ങൾ" /> മല / മൂത്ര വിസർജ്ജനത്തിലെ മാറ്റങ്ങൾ</label>
+              <label class="check-item"><input type="checkbox" name="sym" value="മറുകുകളിലെ മാറ്റം" /> മറുകുകളുടെ വലുപ്പത്തിലോ നിറത്തിലോ ഉള്ള മാറ്റം</label>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary" onclick="goStep(2)">← പിന്നോട്ട്</button>
+            <button type="button" class="btn btn-primary" onclick="goStep(4)">അവലോകനം →</button>
+          </div>
+        </section>
+
+        <!-- STEP 4 -->
+        <section class="card hidden" id="step4">
+          <h2 class="card-title">ഘട്ടം 4: അവലോകനവും സമർപ്പണവും</h2>
+          <ul class="review-list" id="reviewContent"></ul>
+          <label class="check-item" style="margin-top:14px;">
+            <input type="checkbox" id="declaration" />
+            <span>മുകളിൽ നൽകിയിട്ടുള്ള വിവരങ്ങൾ എന്റെ അറിവിൽ ശരിയാണ്. പ്രാഥമിക ക്യാൻസർ നിർണ്ണയ പരിശോധനയ്ക്കായി രജിസ്റ്റർ ചെയ്യാൻ ഞാൻ സമ്മതിക്കുന്നു.</span>
+          </label>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary" onclick="goStep(3)">← പിന്നോട്ട്</button>
+            <button type="button" class="btn btn-primary" id="submitBtn" onclick="submitRegistration()">രജിസ്റ്റർ ചെയ്യുക ✓</button>
+          </div>
+        </section>
+      </form>
+
+      <!-- CONFIRMATION SLIP -->
+      <section class="card hidden" id="slipView">
+        <div class="slip-box" id="printableSlip">
+          <div class="slip-header">
+            <h2 style="font-size:1.25rem; color:var(--primary-dark);">ക്യാൻ കോട്ടയം (CAN KOTTAYAM) 2026-27</h2>
+            <p style="font-size:0.88rem;">അർപ്പൂക്കര ഗ്രാമപഞ്ചായത്ത് &amp; കുടുംബാരോഗ്യ കേന്ദ്രം അതിരമ്പുഴ</p>
+            <p style="font-size:0.82rem; margin-top:2px;">പ്രാഥമിക ക്യാൻസർ നിർണ്ണയ രജിസ്ട്രേഷൻ സ്ലിപ്പ്</p>
+          </div>
+          <div class="slip-grid" id="slipDetails"></div>
+          <div class="hwc-highlight" id="slipHwc"></div>
+          <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; font-size:0.85rem;">
+            <div>ബന്ധപ്പെടേണ്ട നമ്പർ: <strong>9747004875</strong></div>
+            <div id="slipSyncBadge"></div>
+          </div>
+        </div>
+        <div class="btn-row no-print">
+          <button type="button" class="btn btn-primary" onclick="window.print()">🖨️ സ്ലിപ്പ് പ്രിന്റ് ചെയ്യുക (A4)</button>
+          <a class="btn btn-wa" id="slipWaBtn" target="_blank" rel="noopener">💬 WhatsApp-ൽ അയക്കുക</a>
+          <button type="button" class="btn btn-secondary" onclick="resetForm()">പുതിയ രജിസ്ട്രേഷൻ</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- LOGIN VIEW -->
+    <section id="loginView" class="hidden no-print">
+      <div class="card login-box">
+        <h2 class="card-title" style="text-align:center;">ജീവനക്കാരുടെ ലോഗിൻ (Staff Login)</h2>
+        <p style="font-size:0.86rem; color:var(--muted); text-align:center; margin-bottom:14px;">
+          രോഗികളുടെ വിവരങ്ങളും ഡാഷ്‌ബോർഡും കാണുന്നതിന് ലോഗിൻ ചെയ്യുക.
+        </p>
+        <div class="form-group">
+          <label for="loginUser">യൂസർനെയിം (Username)</label>
+          <input type="text" id="loginUser" placeholder="യൂസർനെയിം നൽകുക" autocomplete="off" />
+        </div>
+        <div class="form-group">
+          <label for="loginPass">പാസ്‌വേഡ് (Password)</label>
+          <div class="pw-wrap">
+            <input type="password" id="loginPass" placeholder="പാസ്‌വേഡ് നൽകുക" />
+            <button type="button" class="pw-toggle" onclick="togglePassword()">കാണുക</button>
+          </div>
+        </div>
+        <p id="loginError" style="color:#b91c1c; font-size:0.86rem; font-weight:600; margin-bottom:10px;" class="hidden"></p>
+        <button type="button" class="btn btn-primary" style="width:100%;" onclick="doLogin()">ലോഗിൻ ചെയ്യുക</button>
+      </div>
+    </section>
+
+    <!-- DASHBOARD VIEW -->
+    <section id="dashboardView" class="hidden no-print">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+          <h2 class="card-title" style="margin-bottom:0;">ജീവനക്കാരുടെ ഡാഷ്‌ബോർഡ്</h2>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary btn-sm" onclick="exportCSV()">📥 CSV ഡൗൺലോഡ്</button>
+            <button type="button" class="btn btn-danger btn-sm" onclick="doLogout()">ലോഗൗട്ട് (Logout)</button>
+          </div>
+        </div>
+
+        <!-- Google Sheet Sync Settings -->
+        <div class="sync-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+            <strong style="font-size:0.9rem; color:var(--primary-dark);">Google Sheet ക്രമീകരണങ്ങൾ (Sync Settings)</strong>
+            <span id="sheetStatusBadge" class="badge badge-sync">കണക്റ്റഡ്</span>
+          </div>
+          <div class="sync-row">
+            <input type="url" id="sheetUrlInput" placeholder="https://script.google.com/macros/s/.../exec" />
+            <button type="button" class="btn btn-primary btn-sm" onclick="saveSheetUrl()">സേവ് ചെയ്യുക</button>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="testSheetConnection()">ടെസ്റ്റ് കണക്ഷൻ</button>
+          </div>
+          <div id="syncTestMsg" style="font-size:0.82rem; margin-top:6px; color:var(--muted);"></div>
+        </div>
+
+        <!-- Summary Cards -->
+        <div class="stats-grid">
+          <div class="stat-card"><div class="stat-num" id="statTotal">0</div><div class="stat-label">ആകെ രജിസ്ട്രേഷനുകൾ</div></div>
+          <div class="stat-card"><div class="stat-num" id="statHigh" style="color:var(--high);">0</div><div class="stat-label">ഉയർന്ന മുൻഗണന</div></div>
+          <div class="stat-card"><div class="stat-num" id="statMed" style="color:var(--med);">0</div><div class="stat-label">ഇടത്തരം മുൻഗണന</div></div>
+          <div class="stat-card"><div class="stat-num" id="statLow" style="color:var(--low);">0</div><div class="stat-label">സാധാരണ പരിശോധന</div></div>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters-bar">
+          <input type="text" id="filterSearch" placeholder="പേര്, ID, ഫോൺ നമ്പർ തിരയുക..." oninput="renderDashboard()" />
+          <select id="filterWard" onchange="renderDashboard()">
+            <option value="">എല്ലാ വാർഡുകളും</option>
+          </select>
+          <select id="filterHwc" onchange="renderDashboard()">
+            <option value="">എല്ലാ HWC-കളും</option>
+            <option value="HWC മണിയാപറമ്പ് (HWC Maniyaparamb)">HWC മണിയാപറമ്പ്</option>
+            <option value="HWC കരിപ്പൂത്തട്ട് (HWC Karippoothattu)">HWC കരിപ്പൂത്തട്ട്</option>
+            <option value="HWC ചൂരക്കാവ് (HWC Choorakkavu)">HWC ചൂരക്കാവ്</option>
+            <option value="HWC കരിപ്പ (HWC Karippa)">HWC കരിപ്പ</option>
+          </select>
+          <select id="filterPriority" onchange="renderDashboard()">
+            <option value="">എല്ലാ മുൻഗണനകളും</option>
+            <option value="ഉയർന്ന മുൻഗണന">ഉയർന്ന മുൻഗണന</option>
+            <option value="ഇടത്തരം മുൻഗണന">ഇടത്തരം മുൻഗണന</option>
+            <option value="സാധാരണ പരിശോധന">സാധാരണ പരിശോധന</option>
+          </select>
+        </div>
+
+        <!-- Table -->
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Reg ID</th>
+                <th>പേര്</th>
+                <th>വയസ്സ് / ലിംഗഭേദം</th>
+                <th>ഫോൺ</th>
+                <th>വാർഡ്</th>
+                <th>റഫർ ചെയ്ത HWC</th>
+                <th>മുൻഗണന</th>
+                <th>നടപടികൾ</th>
+              </tr>
+            </thead>
+            <tbody id="dashTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer no-print">
+      ക്യാൻ കോട്ടയം (CAN KOTTAYAM) 2026-27 • അർപ്പൂക്കര ഗ്രാമപഞ്ചായത്ത് &amp; FHC അതിരമ്പുഴ • സഹായ നമ്പർ: <a href="tel:9747004875" style="color:var(--primary-dark); font-weight:700;">9747004875</a>
+    </footer>
+  </div>
+
+  <script>
+    // Permanently embedded Google Apps Script Web App URL
+    const DEFAULT_GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycbxldBPka1K6Bu3kVT82ZAfHX-ixxoe8Qe1Mu8uTkzKGAHG7XRTXRYWM_rkoobqHXYL_/exec";
+    let GOOGLE_SHEET_URL = localStorage.getItem('ck_sheet_url') || DEFAULT_GOOGLE_SHEET_URL;
+
+    const WA_BASE = 'https://' + 'wa.me/919747004875';
+    const STORAGE_KEY = 'ck_arp_registrations_v1';
+    const SESSION_KEY = 'ck_arp_staff_auth';
+    const AUTH_USER = 'ck2026';
+    const AUTH_PASS = 'Can@2026';
+
+    let currentStep = 1;
+    let lastRecord = null;
+
+    // Ward to HWC routing
+    function getHwcForWard(w) {
+      const wardNum = parseInt(w, 10);
+      if ([1, 2, 3, 5].includes(wardNum)) return 'HWC മണിയാപറമ്പ് (HWC Maniyaparamb)';
+      if ([4, 10, 13, 15, 17].includes(wardNum)) return 'HWC കരിപ്പൂത്തട്ട് (HWC Karippoothattu)';
+      if ([6, 7, 8, 9].includes(wardNum)) return 'HWC ചൂരക്കാവ് (HWC Choorakkavu)';
+      if ([11, 12, 14, 16].includes(wardNum)) return 'HWC കരിപ്പ (HWC Karippa)';
+      return '';
+    }
+
+    // Init dropdowns and header links
+    function init() {
+      const wardSel = document.getElementById('ward');
+      const filterWard = document.getElementById('filterWard');
+      for (let i = 1; i <= 17; i++) {
+        const opt = document.createElement('option');
+        opt.value = i;
+        opt.textContent = `വാർഡ് ${i}`;
+        wardSel.appendChild(opt);
+
+        const opt2 = document.createElement('option');
+        opt2.value = i;
+        opt2.textContent = `വാർഡ് ${i}`;
+        filterWard.appendChild(opt2);
+      }
+      document.getElementById('headerWaLink').href = WA_BASE + '?text=' + encodeURIComponent('ക്യാൻ കോട്ടയം (CAN KOTTAYAM) 2026-27 ക്യാൻസർ നിർണ്ണയ പരിശോധനയുമായി ബന്ധപ്പെട്ട വിവരങ്ങൾ അറിയാനാണ്.');
+      document.getElementById('sheetUrlInput').value = GOOGLE_SHEET_URL;
+      updateSheetStatusBadge();
+    }
+
+    function updateHwcDisplay() {
+      const w = document.getElementById('ward').value;
+      const badge = document.getElementById('hwcBadge');
+      if (!w) { badge.style.display = 'none'; return; }
+      const hwc = getHwcForWard(w);
+      badge.textContent = `നിർദ്ദേശിക്കപ്പെട്ട കേന്ദ്രം: ${hwc}`;
+      badge.style.display = 'block';
+    }
+
+    function toggleFemaleSections() {
+      const isFemale = document.getElementById('gender').value === 'സ്ത്രീ';
+      document.getElementById('breastSection').classList.toggle('hidden', !isFemale);
+      document.getElementById('cervicalSection').classList.toggle('hidden', !isFemale);
+      if (!isFemale) {
+        document.querySelectorAll('#breastSection input, #cervicalSection input').forEach(cb => cb.checked = false);
+      }
+    }
+
+    function goStep(step) {
+      if (step > 1) {
+        const name = document.getElementById('name').value.trim();
+        const age = document.getElementById('age').value.trim();
+        const gender = document.getElementById('gender').value;
+        const phone = document.getElementById('phone').value.trim();
+        const ward = document.getElementById('ward').value;
+        const address = document.getElementById('address').value.trim();
+        if (!name || !age || !gender || !/^\d{10}$/.test(phone) || !ward || !address) {
+          alert('ദയവായി ഘട്ടം 1-ലെ നിർബന്ധിത വിവരങ്ങളും (10 അക്ക ഫോൺ നമ്പർ ഉൾപ്പെടെ) കൃത്യമായി നൽകുക.');
+          return;
+        }
+      }
+      currentStep = step;
+      for (let i = 1; i <= 4; i++) {
+        document.getElementById('step' + i).classList.toggle('hidden', i !== step);
+        const st = document.getElementById('st' + i);
+        st.classList.toggle('active', i === step);
+        st.classList.toggle('done', i < step);
+      }
+      if (step === 4) buildReview();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function getCheckedValues(nameAttr) {
+      return Array.from(document.querySelectorAll(`input[name="${nameAttr}"]:checked`)).map(el => el.value);
+    }
+
+    function calculatePriority(risks, syms) {
+      if (syms.length > 0) return 'ഉയർന്ന മുൻഗണന';
+      if (risks.length > 0) return 'ഇടത്തരം മുൻഗണന';
+      return 'സാധാരണ പരിശോധന';
+    }
+
+    function priorityBadgeHtml(p) {
+      if (p === 'ഉയർന്ന മുൻഗണന') return `<span class="badge badge-high">${p}</span>`;
+      if (p === 'ഇടത്തരം മുൻഗണന') return `<span class="badge badge-med">${p}</span>`;
+      return `<span class="badge badge-low">${p}</span>`;
+    }
+
+    function buildReview() {
+      const w = document.getElementById('ward').value;
+      const risks = getCheckedValues('risk');
+      const syms = getCheckedValues('sym');
+      const priority = calculatePriority(risks, syms);
+      const list = document.getElementById('reviewContent');
+      list.innerHTML = `
+        <li><strong>പേര്:</strong> ${escapeHtml(document.getElementById('name').value)}</li>
+        <li><strong>വയസ്സ് / ലിംഗഭേദം:</strong> ${escapeHtml(document.getElementById('age').value)} / ${escapeHtml(document.getElementById('gender').value)}</li>
+        <li><strong>മൊബൈൽ:</strong> ${escapeHtml(document.getElementById('phone').value)}</li>
+        <li><strong>വാർഡ്:</strong> വാർഡ് ${escapeHtml(w)}</li>
+        <li><strong>റഫർ ചെയ്ത HWC:</strong> ${escapeHtml(getHwcForWard(w))}</li>
+        <li><strong>മേൽവിലാസം:</strong> ${escapeHtml(document.getElementById('address').value)}</li>
+        <li><strong>ആശാ വർക്കർ:</strong> ${escapeHtml(document.getElementById('asha').value || 'നൽകിയിട്ടില്ല')}</li>
+        <li><strong>ജീവിതശൈലി / ചരിത്രം:</strong> ${risks.length ? escapeHtml(risks.join(', ')) : 'ഒന്നുമില്ല'}</li>
+        <li><strong>ലക്ഷണങ്ങൾ:</strong> ${syms.length ? escapeHtml(syms.join(', ')) : 'ഒന്നുമില്ല'}</li>
+        <li><strong>മുൻഗണനാ നില:</strong> ${priorityBadgeHtml(priority)}</li>
+      `;
+    }
+
+    function getRecords() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }
+      catch { return []; }
+    }
+    function saveRecords(arr) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(arr));
+    }
+
+    function generateRegId() {
+      const recs = getRecords();
+      const num = 1001 + recs.length;
+      return `CK-ARP-${num}`;
+    }
+
+    async function submitRegistration() {
+      if (!document.getElementById('declaration').checked) {
+        alert('ദയവായി സമ്മതപത്രം (Declaration) ടിക്ക് ചെയ്യുക.');
+        return;
+      }
+
+      const btn = document.getElementById('submitBtn');
+      btn.disabled = true;
+      btn.textContent = 'സമർപ്പിക്കുന്നു...';
+
+      const w = document.getElementById('ward').value;
+      const risks = getCheckedValues('risk');
+      const syms = getCheckedValues('sym');
+      const priority = calculatePriority(risks, syms);
+
+      const record = {
+        timestamp: new Date().toLocaleString('en-IN'),
+        regId: generateRegId(),
+        name: document.getElementById('name').value.trim(),
+        age: document.getElementById('age').value.trim(),
+        gender: document.getElementById('gender').value,
+        phone: document.getElementById('phone').value.trim(),
+        ward: `വാർഡ് ${w}`,
+        wardNum: w,
+        hwc: getHwcForWard(w),
+        address: document.getElementById('address').value.trim(),
+        asha: document.getElementById('asha').value.trim(),
+        riskFactors: risks,
+        symptoms: syms,
+        priority: priority,
+        synced: false
+      };
+
+      // Send to Google Sheet
+      if (GOOGLE_SHEET_URL) {
+        try {
+          await fetch(GOOGLE_SHEET_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({
+              timestamp: record.timestamp,
+              regId: record.regId,
+              name: record.name,
+              age: record.age,
+              gender: record.gender,
+              phone: record.phone,
+              ward: record.ward,
+              hwc: record.hwc,
+              address: record.address,
+              asha: record.asha,
+              riskFactors: record.riskFactors,
+              symptoms: record.symptoms,
+              priority: record.priority
+            })
+          });
+          record.synced = true;
+        } catch (err) {
+          console.error('Google Sheet sync failed:', err);
+          record.synced = false;
+        }
+      }
+
+      // Local backup
+      const recs = getRecords();
+      recs.unshift(record);
+      saveRecords(recs);
+      lastRecord = record;
+
+      btn.disabled = false;
+      btn.textContent = 'രജിസ്റ്റർ ചെയ്യുക ✓';
+      showSlip(record);
+    }
+
+    function showSlip(r) {
+      document.getElementById('regForm').classList.add('hidden');
+      document.getElementById('stepsBar').classList.add('hidden');
+      document.getElementById('slipView').classList.remove('hidden');
+
+      document.getElementById('slipDetails').innerHTML = `
+        <div><div class="slip-label">രജിസ്ട്രേഷൻ ID</div><div class="slip-val">${escapeHtml(r.regId)}</div></div>
+        <div><div class="slip-label">തീയതി / സമയം</div><div class="slip-val">${escapeHtml(r.timestamp)}</div></div>
+        <div><div class="slip-label">പേര്</div><div class="slip-val">${escapeHtml(r.name)}</div></div>
+        <div><div class="slip-label">വയസ്സ് / ലിംഗഭേദം</div><div class="slip-val">${escapeHtml(r.age)} / ${escapeHtml(r.gender)}</div></div>
+        <div><div class="slip-label">മൊബൈൽ നമ്പർ</div><div class="slip-val">${escapeHtml(r.phone)}</div></div>
+        <div><div class="slip-label">വാർഡ്</div><div class="slip-val">${escapeHtml(r.ward)}</div></div>
+        <div class="full"><div class="slip-label">മേൽവിലാസം</div><div class="slip-val">${escapeHtml(r.address)}</div></div>
+        <div class="full"><div class="slip-label">മുൻഗണനാ നില</div><div class="slip-val">${priorityBadgeHtml(r.priority)}</div></div>
+      `;
+      document.getElementById('slipHwc').textContent = `പരിശോധനയ്ക്കായി പോകേണ്ട കേന്ദ്രം: ${r.hwc}`;
+
+      const syncBadge = document.getElementById('slipSyncBadge');
+      if (r.synced) {
+        syncBadge.innerHTML = `<span class="badge badge-sync">☁️ Google Sheet-ൽ സേവ് ചെയ്തു</span>`;
+      } else {
+        syncBadge.innerHTML = `<span class="badge badge-local">💾 ഫോണിൽ ലോക്കലായി സേവ് ചെയ്തു</span>`;
+      }
+
+      const waMsg = `ക്യാൻ കോട്ടയം (CAN KOTTAYAM) 2026-27\nID: ${r.regId}\nപേര്: ${r.name}\nവാർഡ്: ${r.ward}\nHWC: ${r.hwc}\nമുൻഗണന: ${r.priority}\nഫോൺ: ${r.phone}`;
+      document.getElementById('slipWaBtn').href = WA_BASE + '?text=' + encodeURIComponent(waMsg);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function resetForm() {
+      document.getElementById('regForm').reset();
+      document.getElementById('hwcBadge').style.display = 'none';
+      document.getElementById('breastSection').classList.add('hidden');
+      document.getElementById('cervicalSection').classList.add('hidden');
+      document.getElementById('slipView').classList.add('hidden');
+      document.getElementById('regForm').classList.remove('hidden');
+      document.getElementById('stepsBar').classList.remove('hidden');
+      goStep(1);
+    }
+
+    // Navigation & Auth
+    function switchView(view) {
+      document.getElementById('tabReg').classList.toggle('active', view === 'reg');
+      document.getElementById('tabDash').classList.toggle('active', view === 'dash');
+
+      if (view === 'reg') {
+        document.getElementById('regView').classList.remove('hidden');
+        document.getElementById('loginView').classList.add('hidden');
+        document.getElementById('dashboardView').classList.add('hidden');
+      } else {
+        document.getElementById('regView').classList.add('hidden');
+        if (sessionStorage.getItem(SESSION_KEY) === 'true') {
+          document.getElementById('loginView').classList.add('hidden');
+          document.getElementById('dashboardView').classList.remove('hidden');
+          renderDashboard();
+        } else {
+          document.getElementById('loginView').classList.remove('hidden');
+          document.getElementById('dashboardView').classList.add('hidden');
+        }
+      }
+    }
+
+    function togglePassword() {
+      const inp = document.getElementById('loginPass');
+      const btn = inp.nextElementSibling;
+      if (inp.type === 'password') { inp.type = 'text'; btn.textContent = 'മറയ്ക്കുക'; }
+      else { inp.type = 'password'; btn.textContent = 'കാണുക'; }
+    }
+
+    function doLogin() {
+      const u = document.getElementById('loginUser').value.trim();
+      const p = document.getElementById('loginPass').value;
+      const err = document.getElementById('loginError');
+      if (u === AUTH_USER && p === AUTH_PASS) {
+        sessionStorage.setItem(SESSION_KEY, 'true');
+        err.classList.add('hidden');
+        switchView('dash');
+      } else {
+        err.textContent = 'തെറ്റായ യൂസർനെയിം അല്ലെങ്കിൽ പാസ്‌വേഡ്.';
+        err.classList.remove('hidden');
+      }
+    }
+
+    function doLogout() {
+      sessionStorage.removeItem(SESSION_KEY);
+      document.getElementById('loginUser').value = '';
+      document.getElementById('loginPass').value = '';
+      switchView('reg');
+    }
+
+    // Dashboard Sync Settings
+    function updateSheetStatusBadge() {
+      const badge = document.getElementById('sheetStatusBadge');
+      if (GOOGLE_SHEET_URL) {
+        badge.className = 'badge badge-sync';
+        badge.textContent = 'കണക്റ്റഡ് (Connected)';
+      } else {
+        badge.className = 'badge badge-local';
+        badge.textContent = 'ഓഫ്‌ലൈൻ (Offline)';
+      }
+    }
+
+    function saveSheetUrl() {
+      const val = document.getElementById('sheetUrlInput').value.trim();
+      GOOGLE_SHEET_URL = val;
+      if (val) localStorage.setItem('ck_sheet_url', val);
+      else localStorage.removeItem('ck_sheet_url');
+      updateSheetStatusBadge();
+      document.getElementById('syncTestMsg').textContent = 'URL സേവ് ചെയ്തു.';
+    }
+
+    async function testSheetConnection() {
+      const msg = document.getElementById('syncTestMsg');
+      if (!GOOGLE_SHEET_URL) { msg.textContent = 'ആദ്യം ഒരു URL നൽകുക.'; return; }
+      msg.textContent = 'കണക്ഷൻ പരിശോധിക്കുന്നു...';
+      try {
+        await fetch(GOOGLE_SHEET_URL, { method: 'GET', mode: 'no-cors' });
+        msg.textContent = 'കണക്ഷൻ അഭ്യർത്ഥന വിജയകരമായി അയച്ചു.';
+      } catch {
+        msg.textContent = 'കണക്ഷൻ പിശക്. ഇന്റർനെറ്റ് അല്ലെങ്കിൽ URL പരിശോധിക്കുക.';
+      }
+    }
+
+    function renderDashboard() {
+      const all = getRecords();
+      document.getElementById('statTotal').textContent = all.length;
+      document.getElementById('statHigh').textContent = all.filter(r => r.priority === 'ഉയർന്ന മുൻഗണന').length;
+      document.getElementById('statMed').textContent = all.filter(r => r.priority === 'ഇടത്തരം മുൻഗണന').length;
+      document.getElementById('statLow').textContent = all.filter(r => r.priority === 'സാധാരണ പരിശോധന').length;
+
+      const q = document.getElementById('filterSearch').value.trim().toLowerCase();
+      const fw = document.getElementById('filterWard').value;
+      const fh = document.getElementById('filterHwc').value;
+      const fp = document.getElementById('filterPriority').value;
+
+      const filtered = all.filter(r => {
+        if (fw && String(r.wardNum || r.ward.replace(/\D/g, '')) !== fw) return false;
+        if (fh && r.hwc !== fh) return false;
+        if (fp && r.priority !== fp) return false;
+        if (q) {
+          const hay = `${r.regId} ${r.name} ${r.phone} ${r.address}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const tbody = document.getElementById('dashTableBody');
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="8" style="text-align:center; color:var(--muted); padding:20px;">രജിസ്ട്രേഷനുകളൊന്നും കണ്ടെത്തിയില്ല.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(r => `
+        <tr>
+          <td><strong>${escapeHtml(r.regId)}</strong></td>
+          <td>${escapeHtml(r.name)}</td>
+          <td>${escapeHtml(r.age)} / ${escapeHtml(r.gender)}</td>
+          <td><a href="tel:${escapeHtml(r.phone)}">${escapeHtml(r.phone)}</a></td>
+          <td>${escapeHtml(r.ward)}</td>
+          <td>${escapeHtml(r.hwc)}</td>
+          <td>${priorityBadgeHtml(r.priority)}</td>
+          <td style="white-space:nowrap;">
+            <button class="btn btn-secondary btn-sm" onclick="printRecord('${escapeHtml(r.regId)}')">🖨️</button>
+            <button class="btn btn-danger btn-sm" onclick="deleteRecord('${escapeHtml(r.regId)}')">🗑️</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function printRecord(regId) {
+      const r = getRecords().find(x => x.regId === regId);
+      if (!r) return;
+      switchView('reg');
+      showSlip(r);
+      setTimeout(() => window.print(), 250);
+    }
+
+    function deleteRecord(regId) {
+      if (!confirm(`${regId} എന്ന രജിസ്ട്രേഷൻ ഡിലീറ്റ് ചെയ്യണോ?`)) return;
+      const next = getRecords().filter(x => x.regId !== regId);
+      saveRecords(next);
+      renderDashboard();
+    }
+
+    function exportCSV() {
+      const recs = getRecords();
+      if (!recs.length) { alert('ഡൗൺലോഡ് ചെയ്യാൻ വിവരങ്ങളൊന്നുമില്ല.'); return; }
+      const headers = ['Timestamp','Reg ID','Name','Age','Gender','Phone','Ward','HWC','Address','ASHA','Risk Factors','Symptoms','Priority'];
+      const rows = recs.map(r => [
+        r.timestamp, r.regId, r.name, r.age, r.gender, r.phone, r.ward, r.hwc, r.address, r.asha || '',
+        (r.riskFactors || []).join('; '), (r.symptoms || []).join('; '), r.priority
+      ].map(v => `"${String(v).replace(/"/g, '""')}"`).join(','));
+      const csv = '\uFEFF' + [headers.join(','), ...rows].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'CAN_KOTTAYAM_2026_27_Registrations.csv';
+      a.click();
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    init();
+  </script>
+</body>
+</html>
